@@ -1,0 +1,16 @@
+Source: memtest-vulkan
+Section: utils
+Priority: optional
+Maintainer: Slimbook <dev@slimbook.es>
+Build-Depends: debhelper-compat (= 13), cargo
+Standards-Version: 4.6.0
+Rules-Requires-Root: no
+Homepage: https://github.com/GpuZelenograd/memtest_vulkan
+
+Package: memtest-vulkan
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Vulkan GPU stress tool
+ Opensource cross-platform tool written in vulkan compute to stress test video memory for stability during overclocking or repair.
+
+
